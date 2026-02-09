@@ -2,6 +2,8 @@ import json
 import random
 from datetime import datetime, timedelta
 
+import utils.transport
+import utils.session
 # Lista de locaciones
 locations = [
     # (Dept, Prov, Dist, Lat, Lon, Weight)
